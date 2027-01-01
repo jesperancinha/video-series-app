@@ -2,7 +2,7 @@ name: VSA Build and reporting
 
 on:
   push:
-    branches: [ master ]
+    branches: [ main ]
 
 jobs:
   build:

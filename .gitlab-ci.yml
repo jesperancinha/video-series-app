@@ -155,7 +155,7 @@ coverage:
   script:
     - mvn jacoco:prepare-agent package jacoco:report
   only:
-    - master
+    - main
   needs:
     - build
   except:
@@ -173,7 +173,7 @@ reporting:
   script:
     - mvn omni-coveragereporter:report
   only:
-    - master
+    - main
   needs:
     - coverage
     - vma-series-edge-e2e

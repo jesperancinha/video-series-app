@@ -18,9 +18,9 @@
   "author": "João Esperancinha",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "15.8.2",
+    "cypress": "16.7.0",
     "ts-node": "10.9.2",
-    "typescript": "5.9.3"
+    "typescript": "7.1.2"
   },
   "dependencies": {}
 }
